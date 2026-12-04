@@ -42,28 +42,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v3.3.4-nightly.20261128` (2026-11-02)
-- **Last commit**: 2026-11-28
+- **Latest**: `v3.3.4-nightly.20261203` (2026-11-02)
+- **Last commit**: 2026-12-03
 - **Assets in release**: 32
 
 ## Popularity
 
-- **Stars**: 7,982 · **Forks**: 864 · **Open issues**: 807 · **Contributors**: 20
+- **Stars**: 7,992 · **Forks**: 866 · **Open issues**: 807 · **Contributors**: 20
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 34 · **Open PRs**: 2 · **Closed issues**: 695 · **Open issues**: 112 · **Commits**: 581
+- **Releases**: 36 · **Merged PRs**: 34 · **Open PRs**: 2 · **Closed issues**: 695 · **Open issues**: 112 · **Commits**: 582
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 2 | 1 | 1 | 1 | 6 | 3 |
-| last60d | 2026-10-04 | 6 | 2 | 1 | 5 | 12 | 12 |
-| 90d | 2026-09-04 | 6 | 6 | 1 | 6 | 15 | 27 |
-| last180d | 2026-06-06 | 7 | 9 | 1 | 28 | 24 | 99 |
-| 360d | 2025-12-08 | 7 | 15 | 2 | 54 | 30 | 126 |
-| last720d | 2024-12-13 | 16 | 17 | 2 | 187 | 68 | 177 |
+| 30d | 2026-11-04 | 3 | 1 | 1 | 0 | 6 | 4 |
+| last60d | 2026-10-05 | 6 | 2 | 1 | 5 | 12 | 13 |
+| 90d | 2026-09-05 | 6 | 6 | 1 | 6 | 15 | 28 |
+| last180d | 2026-06-07 | 7 | 9 | 1 | 28 | 24 | 100 |
+| 360d | 2025-12-09 | 7 | 15 | 2 | 53 | 30 | 127 |
+| last720d | 2024-12-14 | 16 | 17 | 2 | 187 | 68 | 178 |
 
 ## Release assets
 
@@ -111,4 +111,4 @@ Install metadata for gost lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:26:41Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:45:12Z._
