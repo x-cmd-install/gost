@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,015 · **Forks**: 866 · **Open issues**: 807 · **Contributors**: 20
+- **Stars**: 8,022 · **Forks**: 866 · **Open issues**: 809 · **Contributors**: 20
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 34 · **Open PRs**: 2 · **Closed issues**: 696 · **Open issues**: 111 · **Commits**: 582
+- **Releases**: 36 · **Merged PRs**: 34 · **Open PRs**: 2 · **Closed issues**: 699 · **Open issues**: 110 · **Commits**: 582
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 3 | 1 | 1 | 1 | 2 | 2 |
-| last60d | 2026-10-09 | 6 | 2 | 1 | 6 | 11 | 13 |
-| 90d | 2026-09-09 | 6 | 5 | 1 | 7 | 14 | 21 |
-| last180d | 2026-06-11 | 7 | 9 | 1 | 27 | 23 | 100 |
-| 360d | 2025-12-13 | 7 | 15 | 2 | 52 | 29 | 127 |
-| last720d | 2024-12-18 | 16 | 17 | 2 | 186 | 65 | 177 |
+| 30d | 2026-11-09 | 3 | 0 | 1 | 2 | 3 | 2 |
+| last60d | 2026-10-10 | 6 | 2 | 1 | 7 | 10 | 13 |
+| 90d | 2026-09-10 | 6 | 5 | 1 | 9 | 14 | 21 |
+| last180d | 2026-06-12 | 7 | 9 | 1 | 29 | 23 | 100 |
+| 360d | 2025-12-14 | 7 | 15 | 2 | 54 | 29 | 127 |
+| last720d | 2024-12-19 | 16 | 17 | 2 | 188 | 65 | 176 |
 
 ## Release assets
 
@@ -111,4 +111,4 @@ Install metadata for gost lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:39:14Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:30:26Z._
