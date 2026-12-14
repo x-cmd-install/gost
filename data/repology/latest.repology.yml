@@ -1,33 +1,56 @@
-- repo: devuan_4_0
-  subrepo: chimaera/main
+- repo: homebrew
   srcname: gost
-  binnames:
-    - golang-github-knqyf263-gost-dev
-    - gost
   visiblename: gost
-  version: 0.1.0+git20181204.5afeda5e
-  origversion: 0.1.0+git20181204.5afeda5e-1.1
-  status: outdated
-  maintainers:
-    - pkg-go-maintainers@lists.alioth.debian.org
-    - iwamatsu@debian.org
-  categories:
-    - misc
-- repo: deepin_25
-  subrepo: community
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: GO Simple Tunnel - a simple tunnel written in golang
+- repo: nix_stable_24_11
   srcname: gost
-  binnames:
-    - golang-github-knqyf263-gost-dev
-    - gost
   visiblename: gost
-  version: 0.1.2
-  origversion: 0.1.2-2
+  version: 2.11.5-unstable-2024-02-02
+  origversion: null
   status: outdated
+  summary: Simple tunnel written in golang
   maintainers:
-    - team+pkg-go@tracker.debian.org
-    - iwamatsu@debian.org
-  categories:
-    - misc
+    - pmy@xqzp.net
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: gost
+  visiblename: gost
+  version: 2.12.0
+  origversion: null
+  status: outdated
+  summary: Simple tunnel written in golang
+  maintainers:
+    - pmy@xqzp.net
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: gost
+  visiblename: gost
+  version: 3.2.5
+  origversion: null
+  status: outdated
+  summary: Simple tunnel written in golang
+  maintainers:
+    - pmy@xqzp.net
+    - nix@caseylink.com
+    - i@qaq.li
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: gost
+  binname: gost
+  visiblename: gost
+  version: 3.3.3
+  origversion: 3.3.3-1
+  status: newest
+  summary: GO Simple Tunnel
+  licenses:
+    - MIT
 - repo: alpine_3_23
   subrepo: community
   srcname: gost
@@ -68,6 +91,43 @@
   licenses:
     - MIT
 - repo: alpine_3_24
+  subrepo: community
+  srcname: gost
+  binname: gost-doc
+  visiblename: gost-doc
+  version: 3.2.6
+  origversion: 3.2.6-r7
+  status: outdated
+  summary: GO Simple Tunnel - a simple tunnel written in golang (documentation)
+  maintainers:
+    - mengzhuo@iscas.ac.cn
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: gost
+  binname: gost
+  visiblename: gost
+  version: 3.2.6
+  origversion: 3.2.6-r7
+  status: outdated
+  summary: GO Simple Tunnel - a simple tunnel written in golang
+  maintainers:
+    - mengzhuo@iscas.ac.cn
+  licenses:
+    - MIT
+- repo: nix_stable_24_05
+  srcname: gost
+  visiblename: gost
+  version: 2.11.5-unstable-2024-02-02
+  origversion: null
+  status: outdated
+  summary: A simple tunnel written in golang
+  maintainers:
+    - pmy@xqzp.net
+  licenses:
+    - MIT
+- repo: alpine_3_25
   subrepo: community
   srcname: gost
   binname: gost-doc
@@ -127,7 +187,7 @@
   binname: gost
   visiblename: gost
   version: 3.3.3
-  origversion: 3.3.3-1
+  origversion: 3.3.3-2
   status: newest
   summary: GO Simple Tunnel
   maintainers:
@@ -175,19 +235,42 @@
     - iwamatsu@debian.org
   categories:
     - misc
+- repo: deepin_25
+  subrepo: community
+  srcname: gost
+  binnames:
+    - golang-github-knqyf263-gost-dev
+    - gost
+  visiblename: gost
+  version: 0.1.2
+  origversion: 0.1.2-2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - iwamatsu@debian.org
+  categories:
+    - misc
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: gost
+  binnames:
+    - golang-github-knqyf263-gost-dev
+    - gost
+  visiblename: gost
+  version: 0.1.0+git20181204.5afeda5e
+  origversion: 0.1.0+git20181204.5afeda5e-1.1
+  status: outdated
+  maintainers:
+    - pkg-go-maintainers@lists.alioth.debian.org
+    - iwamatsu@debian.org
+  categories:
+    - misc
 - repo: homebrew
   srcname: gost
   visiblename: gost
   version: 3.3.3
   origversion: null
   status: newest
-  summary: GO Simple Tunnel - a simple tunnel written in golang
-- repo: homebrew
-  srcname: gost
-  visiblename: gost
-  version: HEAD
-  origversion: null
-  status: rolling
   summary: GO Simple Tunnel - a simple tunnel written in golang
 - repo: macports
   srcname: net/gost
@@ -226,54 +309,10 @@
   summary: GO Simple Tunnel
   licenses:
     - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: gost
-  binname: gost
-  visiblename: gost
-  version: 3.3.3
-  origversion: 3.3.3-1
-  status: newest
-  summary: GO Simple Tunnel
-  licenses:
-    - MIT
-- repo: nix_stable_24_05
+- repo: nix_stable_26_05
   srcname: gost
   visiblename: gost
-  version: 2.11.5-unstable-2024-02-02
-  origversion: null
-  status: outdated
-  summary: A simple tunnel written in golang
-  maintainers:
-    - pmy@xqzp.net
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: gost
-  visiblename: gost
-  version: 2.11.5-unstable-2024-02-02
-  origversion: null
-  status: outdated
-  summary: Simple tunnel written in golang
-  maintainers:
-    - pmy@xqzp.net
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: gost
-  visiblename: gost
-  version: 2.12.0
-  origversion: null
-  status: outdated
-  summary: Simple tunnel written in golang
-  maintainers:
-    - pmy@xqzp.net
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: gost
-  visiblename: gost
-  version: 3.2.5
+  version: 3.3.2
   origversion: null
   status: outdated
   summary: Simple tunnel written in golang
@@ -283,12 +322,12 @@
     - i@qaq.li
   licenses:
     - MIT
-- repo: nix_stable_26_05
+- repo: nix_stable_26_11
   srcname: gost
   visiblename: gost
-  version: 3.3.2
+  version: 3.3.3
   origversion: null
-  status: outdated
+  status: newest
   summary: Simple tunnel written in golang
   maintainers:
     - pmy@xqzp.net
@@ -309,17 +348,6 @@
     - i@qaq.li
   licenses:
     - MIT
-- repo: parabola
-  subrepo: extra
-  srcname: gost
-  binname: gost
-  visiblename: gost
-  version: 3.3.3
-  origversion: 3.3.3-1
-  status: newest
-  summary: GO Simple Tunnel
-  licenses:
-    - MIT
 - repo: pardus_21
   subrepo: main
   srcname: gost
@@ -335,21 +363,6 @@
     - iwamatsu@debian.org
   categories:
     - misc
-- repo: pureos_amber
-  subrepo: amber/main
-  srcname: gost
-  binnames:
-    - golang-github-knqyf263-gost-dev
-    - gost
-  visiblename: gost
-  version: 0.1.0+git20181204.5afeda5e
-  origversion: 0.1.0+git20181204.5afeda5e-1
-  status: outdated
-  maintainers:
-    - pkg-go-maintainers@lists.alioth.debian.org
-    - iwamatsu@debian.org
-  categories:
-    - devel
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: gost
