@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,059 · **Forks**: 868 · **Open issues**: 810 · **Contributors**: 20
+- **Stars**: 8,066 · **Forks**: 868 · **Open issues**: 810 · **Contributors**: 20
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 3 | 0 | 0 | 2 | 4 | 2 |
-| last60d | 2026-10-16 | 6 | 2 | 1 | 7 | 9 | 12 |
-| 90d | 2026-09-16 | 6 | 4 | 1 | 8 | 14 | 21 |
-| last180d | 2026-06-18 | 7 | 8 | 1 | 27 | 23 | 87 |
-| 360d | 2025-12-20 | 7 | 15 | 2 | 52 | 30 | 127 |
-| last720d | 2024-12-25 | 16 | 17 | 2 | 183 | 66 | 174 |
+| 30d | 2026-11-16 | 3 | 0 | 0 | 2 | 4 | 2 |
+| last60d | 2026-10-17 | 6 | 2 | 1 | 7 | 9 | 12 |
+| 90d | 2026-09-17 | 6 | 4 | 1 | 8 | 14 | 21 |
+| last180d | 2026-06-19 | 7 | 8 | 1 | 26 | 23 | 87 |
+| 360d | 2025-12-21 | 7 | 15 | 2 | 52 | 30 | 127 |
+| last720d | 2024-12-26 | 16 | 17 | 2 | 183 | 66 | 174 |
 
 ## Release assets
 
@@ -111,4 +111,4 @@ Install metadata for gost lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:21:03Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T16:13:50Z._
