@@ -14,11 +14,11 @@ x install gost
 
 ## Code insight
 
-Total: **9,603** lines of code across **170** files in the top 5 languages.
+Total: **9,661** lines of code across **171** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 5,808 | 860 | 928 | 38 |
+| Go | 5,866 | 866 | 929 | 39 |
 | Yaml | 2,135 | 145 | 103 | 109 |
 | Python | 981 | 40 | 231 | 21 |
 | Sh | 566 | 22 | 66 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.3.4-nightly.20261230` (2026-11-02)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2027-01-01
 - **Assets in release**: 32
 
 ## Popularity
 
-- **Stars**: 8,142 · **Forks**: 882 · **Open issues**: 814 · **Contributors**: 22
+- **Stars**: 8,149 · **Forks**: 883 · **Open issues**: 814 · **Contributors**: 23
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 36 · **Open PRs**: 3 · **Closed issues**: 699 · **Open issues**: 115 · **Commits**: 587
+- **Releases**: 36 · **Merged PRs**: 37 · **Open PRs**: 3 · **Closed issues**: 699 · **Open issues**: 115 · **Commits**: 589
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 3 | 2 | 1 | 0 | 7 | 3 |
-| last60d | 2026-11-01 | 4 | 3 | 2 | 4 | 10 | 7 |
-| 90d | 2026-10-02 | 6 | 4 | 2 | 8 | 16 | 16 |
-| last180d | 2026-07-04 | 7 | 10 | 2 | 17 | 25 | 72 |
-| 360d | 2026-01-05 | 7 | 16 | 3 | 46 | 34 | 129 |
-| last720d | 2025-01-10 | 15 | 19 | 3 | 176 | 66 | 176 |
+| 30d | 2026-12-02 | 3 | 3 | 1 | 0 | 7 | 4 |
+| last60d | 2026-11-02 | 4 | 4 | 2 | 4 | 10 | 8 |
+| 90d | 2026-10-03 | 6 | 5 | 2 | 8 | 16 | 17 |
+| last180d | 2026-07-05 | 7 | 11 | 2 | 16 | 25 | 73 |
+| 360d | 2026-01-06 | 7 | 17 | 3 | 46 | 34 | 130 |
+| last720d | 2025-01-11 | 15 | 20 | 3 | 174 | 66 | 176 |
 
 ## Release assets
 
@@ -111,4 +111,4 @@ Install metadata for gost lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:26:37Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:46:21Z._
