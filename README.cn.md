@@ -42,13 +42,13 @@ x install gost
 
 ## 发布
 
-- **最新版本**: `v3.3.4-nightly.20261230` (2026-11-02)
+- **最新版本**: `v3.3.4-nightly.20270101` (2026-11-02)
 - **最近提交**: 2027-01-01
 - **Release 含资产**: 32 个
 
 ## 流行度
 
-- **Star**: 8,149 · **Fork**: 883 · **开放 issue**: 814 · **贡献者**: 23
+- **Star**: 8,153 · **Fork**: 883 · **开放 issue**: 814 · **贡献者**: 23
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install gost
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 3 | 3 | 1 | 0 | 7 | 4 |
-| last60d | 2026-11-02 | 4 | 4 | 2 | 4 | 10 | 8 |
-| 90d | 2026-10-03 | 6 | 5 | 2 | 8 | 16 | 17 |
-| last180d | 2026-07-05 | 7 | 11 | 2 | 16 | 25 | 73 |
-| 360d | 2026-01-06 | 7 | 17 | 3 | 46 | 34 | 130 |
-| last720d | 2025-01-11 | 15 | 20 | 3 | 174 | 66 | 176 |
+| 30d | 2026-12-03 | 3 | 3 | 1 | 0 | 7 | 4 |
+| last60d | 2026-11-03 | 3 | 4 | 2 | 4 | 10 | 8 |
+| 90d | 2026-10-04 | 6 | 5 | 2 | 8 | 16 | 17 |
+| last180d | 2026-07-06 | 7 | 11 | 2 | 16 | 24 | 73 |
+| 360d | 2026-01-07 | 7 | 17 | 3 | 46 | 34 | 130 |
+| last720d | 2025-01-12 | 15 | 20 | 3 | 173 | 66 | 176 |
 
 ## Release 资产
 
@@ -102,6 +102,18 @@ x install gost
 | [gost_3.3.3_windows_amd64v3.zip](https://github.com/go-gost/gost/releases/download/v3.3.3/gost_3.3.3_windows_amd64v3.zip) | 16.7 MiB | `native/win/x64` |
 | [gost_3.3.3_windows_arm64.zip](https://github.com/go-gost/gost/releases/download/v3.3.3/gost_3.3.3_windows_arm64.zip) | 14.7 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/gost) 上共有 **42** 个发行版报告此项目。**10** 个 ✅ 已是最新上游版本，**31** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Ubuntu 24.04 LTS | `0.1.2` | ⚠️ outdated |
+| Arch | `3.3.3` | ✅ latest |
+| Homebrew | `3.3.3` | ✅ latest |
+| Nix unstable | `3.3.3` | ✅ latest |
+| Alpine edge | `3.2.6` | ⚠️ outdated |
+
 ## 改进这些数据
 
 gost 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `gost` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -111,4 +123,4 @@ gost 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T07:46:21Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T07:22:05Z._

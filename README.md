@@ -42,13 +42,13 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v3.3.4-nightly.20261230` (2026-11-02)
+- **Latest**: `v3.3.4-nightly.20270101` (2026-11-02)
 - **Last commit**: 2027-01-01
 - **Assets in release**: 32
 
 ## Popularity
 
-- **Stars**: 8,149 · **Forks**: 883 · **Open issues**: 814 · **Contributors**: 23
+- **Stars**: 8,153 · **Forks**: 883 · **Open issues**: 814 · **Contributors**: 23
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 3 | 3 | 1 | 0 | 7 | 4 |
-| last60d | 2026-11-02 | 4 | 4 | 2 | 4 | 10 | 8 |
-| 90d | 2026-10-03 | 6 | 5 | 2 | 8 | 16 | 17 |
-| last180d | 2026-07-05 | 7 | 11 | 2 | 16 | 25 | 73 |
-| 360d | 2026-01-06 | 7 | 17 | 3 | 46 | 34 | 130 |
-| last720d | 2025-01-11 | 15 | 20 | 3 | 174 | 66 | 176 |
+| 30d | 2026-12-03 | 3 | 3 | 1 | 0 | 7 | 4 |
+| last60d | 2026-11-03 | 3 | 4 | 2 | 4 | 10 | 8 |
+| 90d | 2026-10-04 | 6 | 5 | 2 | 8 | 16 | 17 |
+| last180d | 2026-07-06 | 7 | 11 | 2 | 16 | 24 | 73 |
+| 360d | 2026-01-07 | 7 | 17 | 3 | 46 | 34 | 130 |
+| last720d | 2025-01-12 | 15 | 20 | 3 | 173 | 66 | 176 |
 
 ## Release assets
 
@@ -102,6 +102,18 @@ Lowest-scoring checks:
 | [gost_3.3.3_windows_amd64v3.zip](https://github.com/go-gost/gost/releases/download/v3.3.3/gost_3.3.3_windows_amd64v3.zip) | 16.7 MiB | `native/win/x64` |
 | [gost_3.3.3_windows_arm64.zip](https://github.com/go-gost/gost/releases/download/v3.3.3/gost_3.3.3_windows_arm64.zip) | 14.7 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **42** distros on [repology.org](https://repology.org/project/gost). **10** are ✅ on the latest upstream release, **31** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Ubuntu 24.04 LTS | `0.1.2` | ⚠️ outdated |
+| Arch | `3.3.3` | ✅ latest |
+| Homebrew | `3.3.3` | ✅ latest |
+| Nix unstable | `3.3.3` | ✅ latest |
+| Alpine edge | `3.2.6` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for gost lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gost` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -111,4 +123,4 @@ Install metadata for gost lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:46:21Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:22:05Z._
